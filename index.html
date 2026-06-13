@@ -3,176 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>新传研习社 - 新闻学学习平台</title>
-    <!-- Bootstrap5 CDN -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <title>秀美江西旅游-首页</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft Yahei"}
+        nav{background:#1a6b58;padding:18px 5%;}
+        nav a{color:#fff;text-decoration:none;margin:0 15px;font-size:17px;}
+        nav a:hover{color:#e6b849;}
+        .banner{height:450px;background:url("鄱阳湖日落航拍.jpg") center/cover;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;}
+        .banner h1{font-size:48px;text-shadow:2px 2px 8px #333;}
+        .banner p{font-size:22px;margin-top:12px;}
+        .intro{width:90%;margin:50px auto;line-height:1.8;font-size:17px;color:#333;}
+        .intro h2{color:#1a6b58;margin-bottom:15px;border-left:5px solid #e6b849;padding-left:10px;}
+        .card-box{width:90%;margin:0 auto 60px;display:flex;gap:25px;flex-wrap:wrap;justify-content:center;}
+        .card{width:320px;border:1px solid #eee;border-radius:8px;overflow:hidden;box-shadow:0 3px 10px #ddd;}
+        .card img{width:100%;height:220px;object-fit:cover;}
+        .card-text{padding:15px;}
+        .card-text h3{color:#1a6b58;margin-bottom:8px;}
+        footer{background:#222;color:#aaa;text-align:center;padding:25px;margin-top:30px;}
+    </style>
 </head>
 <body>
     <!-- 导航栏 -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">📰 新传研习社</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navMenu">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link active" href="index.html">首页</a></li>
-                    <li class="nav-item"><a class="nav-link" href="news.html">行业资讯</a></li>
-                    <li class="nav-item"><a class="nav-link" href="knowledge.html">新闻知识库</a></li>
-                </ul>
-            </div>
-        </div>
+    <nav>
+        <a href="index.html">首页</a>
+        <a href="scenic.html">热门景点</a>
+        <a href="food.html">赣味美食</a>
+        <a href="#">旅行攻略</a>
+        <a href="#">联系我们</a>
     </nav>
 
-    <!-- 轮播横幅 -->
-    <div class="carousel slide mt-5 pt-3" data-bs-ride="carousel">
-        <div class="carousel-indicators">
-            <button data-bs-target=".carousel" data-bs-slide-to="0" class="active"></button>
-            <button data-bs-target=".carousel" data-bs-slide-to="1"></button>
-            <button data-bs-target=".carousel" data-bs-slide-to="2"></button>
+    <!-- 首屏轮播 -->
+    <div class="banner">
+        <div>
+            <h1>赣鄱山水，秀美江西</h1>
+            <p>踏遍千山，独恋赣江风月</p>
         </div>
-        <div class="carousel-inner">
-            <div class="carousel-item active">
-                <img src="https://img1.baidu.com/it/u=129456789,345678921&fm=253&fmt=auto&app=138&f=JPEG?w=1200&h=420" alt="新闻采访">
-                <div class="carousel-caption">
-                    <h3>做有温度、有立场、有深度的新闻人</h3>
-                    <p>系统学习新闻学理论、采写编评全流程技能</p>
-                </div>
-            </div>
-            <div class="carousel-item">
-                <img src="https://img0.baidu.com/it/u=23456789,12345678&fm=253&fmt=auto&app=120&f=JPEG?w=1200&h=420" alt="新媒体传播">
-                <div class="carousel-caption">
-                    <h3>新媒体时代传播变革</h3>
-                    <p>短视频、直播、融媒体深度解析</p>
-                </div>
-            </div>
-            <div class="carousel-item">
-                <img src="https://img2.baidu.com/it/u=34567890,98765432&fm=253&fmt=auto&app=100&f=JPEG?w=1200&h=420" alt="新闻演播">
-                <div class="carousel-caption">
-                    <h3>新闻法治与职业伦理</h3>
-                    <p>守住新闻底线，恪守记者职业道德</p>
-                </div>
-            </div>
-        </div>
-        <button class="carousel-control-prev" data-bs-target=".carousel" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon"></span>
-        </button>
-        <button class="carousel-control-next" data-bs-target=".carousel" data-bs-slide="next">
-            <span class="carousel-control-next-icon"></span>
-        </button>
     </div>
 
-    <!-- 主体内容 -->
-    <div class="container">
-        <!-- 平台简介 -->
-        <h2 class="section-title">平台简介</h2>
-        <div class="row align-items-center mb-5">
-            <div class="col-md-6">
-                <p>新传研习社是面向新闻学、网络与新媒体、传播学专业学生打造的免费学习网站。汇集经典教材笔记、业界大咖访谈、媒体招聘信息、新闻写作模板、新闻法规条文等全套学习资料，兼顾课堂应试与实习就业。</p>
-                <p>覆盖纸媒、广电、融媒体、自媒体、公关广告多就业方向，助力每一位新闻学子夯实专业功底。</p>
-            </div>
-            <div class="col-md-6">
-                <img src="https://img1.baidu.com/it/u=11223344,55667788&fm=253&fmt=auto&app=90&f=JPEG?w=600&h=350" class="img-fluid rounded shadow">
-            </div>
-        </div>
+    <!-- 江西简介 -->
+    <div class="intro">
+        <h2>走进江西</h2>
+        <p>江西，别称赣鄱大地，长江中下游江南腹地，名山、名楼、古村、碧水齐聚一身。北拥鄱阳湖浩渺烟波，西倚庐山云雾仙境，东藏婺源徽派古村，省会南昌英雄城底蕴厚重，景德镇千年瓷文化名扬世界。
+        <br>这里不止有山水风光，更是红色革命摇篮、千年文脉故土，四季皆可出游，春看花、夏避暑、秋晒秋、冬赏雪。</p>
+    </div>
 
-        <!-- 热门新闻推荐 -->
-        <h2 class="section-title">热门行业资讯</h2>
-        <div class="row">
-            <div class="col-lg-4 col-md-6">
-                <div class="news-card">
-                    <img src="https://img2.baidu.com/it/u=22334455,66778899&fm=253&fmt=auto&app=80&f=JPEG?w=400&h=200">
-                    <div class="card-body">
-                        <span class="tag tag-hot">热点</span>
-                        <h5 onclick="readNews('2026主流媒体融媒体转型新布局')">2026主流媒体融媒体转型新布局</h5>
-                        <p class="card-date">2026-06-08 · 行业动态</p>
-                        <p>央媒地方台加速AI采编、数字演播厅建设，技术赋能新闻生产...</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-4 col-md-6">
-                <div class="news-card">
-                    <img src="https://img0.baidu.com/it/u=33445566,77889911&fm=253&fmt=auto&app=80&f=JPEG?w=400&h=200">
-                    <div class="card-body">
-                        <span class="tag">招聘</span>
-                        <h5 onclick="readNews">多家头部媒体开启暑期实习招募</h5>
-                        <p class="card-date">2026-06-05 · 实习信息</p>
-                        <p>人民日报、新华社、芒果TV开放采编、编导、新媒体运营岗位...</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-4 col-md-6">
-                <div class="news-card">
-                    <img src="https://img2.baidu.com/it/u=44556677,88991122&fm=253&fmt=auto&app=80&f=JPEG?w=400&h=200">
-                    <div class="card-body">
-                        <span class="tag">赛事</span>
-                        <h5 onclick="readNews">全国大学生新闻作品大赛开始征稿</h5>
-                        <p class="card-date">2026-06-01 · 竞赛通知</p>
-                        <p>消息、通讯、短视频、深度报道四类作品均可投稿，丰厚奖金证书...</p>
-                    </div>
-                </div>
+    <!-- 景点卡片 -->
+    <div class="card-box">
+        <div class="card">
+            <img src="庐山五老峰云海.jpg" alt="庐山云海">
+            <div class="card-text">
+                <h3>庐山风景区</h3>
+                <p>世界文化遗产，云雾缭绕避暑胜地</p>
             </div>
         </div>
-        <div class="text-center mt-3">
-            <a href="news.html" class="btn btn-primary">查看更多资讯</a>
+        <div class="card">
+            <img src="婺源篁岭晒秋全景.jpg" alt="篁岭晒秋">
+            <div class="card-text">
+                <h3>婺源篁岭</h3>
+                <p>中国最美乡村，晒秋网红打卡地</p>
+            </div>
         </div>
-
-        <!-- 快速学习入口 -->
-        <h2 class="section-title">学习快速通道</h2>
-        <div class="row g-4 text-center my-4">
-            <div class="col-md-4">
-                <div class="p-4 bg-white rounded shadow">
-                    <h4>📚 理论知识</h4>
-                    <p>新闻学概论、中外新闻史、传播学教程</p>
-                    <a href="knowledge.html" class="btn btn-outline-primary">进入学习</a>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="p-4 bg-white rounded shadow">
-                    <h4>✍️ 采写实操</h4>
-                    <p>消息、通讯、评论、特稿写作模板</p>
-                    <a href="knowledge.html" class="btn btn-outline-primary">进入学习</a>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="p-4 bg-white rounded shadow">
-                    <h4>⚖️ 新闻法规</h4>
-                    <p>新闻侵权、保密条例、记者职业准则</p>
-                    <a href="knowledge.html" class="btn btn-outline-primary">进入学习</a>
-                </div>
+        <div class="card">
+            <img src="滕王阁夜景.jpg" alt="滕王阁">
+            <div class="card-text">
+                <h3>南昌滕王阁</h3>
+                <p>江南三大名楼，王勃《滕王阁序》传世</p>
             </div>
         </div>
     </div>
 
-    <!-- 页脚 -->
     <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4">
-                    <h4 class="footer-title">新传研习社</h4>
-                    <p>专注新闻学与传播学免费学习资源分享平台</p>
-                </div>
-                <div class="col-md-4">
-                    <h4 class="footer-title">导航链接</h4>
-                    <p><a href="index.html">首页</a></p>
-                    <p><a href="news.html">行业资讯</a></p>
-                    <p><a href="knowledge.html">知识库</a></p>
-                </div>
-                <div class="col-md-4">
-                    <h4 class="footer-title">联系我们</h4>
-                    <p>邮箱：newsstudy@163.com</p>
-                    <p>交流QQ群：123456789</p>
-                </div>
-            </div>
-            <div class="copyright">
-                © 2026 新传研习社 版权所有 | 仅供学习演示使用
-            </div>
-        </div>
+        <p>江西文旅官方推荐游览平台 | 地址：江西省南昌市红谷滩文旅大厦</p>
+        <p style="margin-top:8px;">©2026 秀美江西旅游网 版权所有</p>
     </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/main.js"></script>
 </body>
 </html>
